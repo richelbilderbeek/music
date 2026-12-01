@@ -22,3 +22,6 @@ build/
 .nextflow.*
 work/
 .nextflow/
+
+# Zensical
+site/
