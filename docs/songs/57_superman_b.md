@@ -4,9 +4,9 @@
 on the 30th of April 2013
 
 - [![PlayOgg](http://static.fsf.org/playogg/Play_ogg_80x15.png "I support PlayOgg!")](http://playogg.org)
-  [Download the OGG of 'Superman B'](http://www.richelbilderbeek.nl/CD07_SupermanB20130621.ogg)
+  [Download the OGG of 'Superman B'](https://github.com/richelbilderbeek/music/raw/main/recordings/CD07_SupermanB20130621.ogg)
   (recorded on the 21st of July of 2013)
-- [Download the MP3 of 'Superman B'](http://www.richelbilderbeek.nl/CD07_SupermanB20130621.mp3)
+- [Download the MP3 of 'Superman B'](../recordings/CD07_SupermanB20130621.mp3)
   (recorded on the 21st of July of 2013)
 - [View the sheet music of 'Superman B' (png)](57_superman_b.png)
 - [View the ABC notation file of 'Superman B'](57_superman_b.abc)

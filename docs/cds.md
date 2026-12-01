@@ -14,5 +14,8 @@ Nr |Title
 
 <!-- markdownlint-enable MD013 -->
 
+All recordings can be played and downloaded
+at the [Recordings](recordings/README.md) page.
+
 [Reviews of Richel Bilderbeek's songs](https://github.com/richelbilderbeek/RichelBilderbeekReviews)
 can be found [at his RichelBilderbeekReviews GitHub repository](https://github.com/richelbilderbeek/RichelBilderbeekReviews).
