@@ -7,6 +7,8 @@ music.4ct
 music.4tc
 music.aux
 music.css
+# ... but not the style of the website
+!docs/stylesheets/music.css
 music.dvi
 music.html
 music.idv

@@ -1,0 +1,130 @@
+/*
+ * Music style for the 'music' section.
+ *
+ * Section titles sit on a staff of five lines,
+ * list items are notes, and the headings look like a concert programme.
+ *
+ * Only used on pages under music/, which get <body data-section="music">
+ * from docs/javascripts/section.js
+ * (on the combined website: from its section_class.js)
+ */
+
+/* Self-hosted, so no visitor data goes to Google; license in docs/fonts */
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/playfair-display-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/playfair-display-latin-400-italic.woff2") format("woff2");
+}
+
+body[data-section="music"] {
+  --music-font: "Playfair Display", Georgia, serif;
+  --music-ink: #3d2459;
+  --music-accent: #b5338a;
+  --music-staff: rgba(61, 36, 89, 0.3);
+  --music-paper: #fbf9f6;
+}
+
+[data-md-color-scheme="slate"] body[data-section="music"],
+body[data-section="music"][data-md-color-scheme="slate"] {
+  --music-ink: #d6c2f0;
+  --music-accent: #f08cc8;
+  --music-staff: rgba(214, 194, 240, 0.3);
+  --music-paper: transparent;
+}
+
+/* Sheet music paper */
+body[data-section="music"] .md-main {
+  background-color: var(--music-paper);
+}
+
+body[data-section="music"] .md-typeset h1,
+body[data-section="music"] .md-typeset h2,
+body[data-section="music"] .md-typeset h3,
+body[data-section="music"] .md-typeset h4 {
+  font-family: var(--music-font);
+  letter-spacing: 0;
+  color: var(--music-ink);
+}
+
+body[data-section="music"] .md-typeset h1 a,
+body[data-section="music"] .md-typeset h2 a,
+body[data-section="music"] .md-typeset h3 a,
+body[data-section="music"] .md-typeset h4 a {
+  color: inherit;
+}
+
+/* The page title like on a concert programme */
+body[data-section="music"] .md-typeset h1 {
+  font-weight: 700;
+  font-size: 2.4rem;
+  text-transform: capitalize;
+}
+
+body[data-section="music"] .md-typeset h1::before {
+  content: "♫ ";
+  color: var(--music-accent);
+}
+
+/* Section titles sitting on a staff of five lines */
+body[data-section="music"] .md-typeset h2 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  padding-bottom: 1.7rem;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--music-staff) 0,
+    var(--music-staff) 1px,
+    transparent 1px,
+    transparent 0.3rem
+  );
+  background-size: 100% calc(1.2rem + 1px);
+  background-position: left bottom;
+  background-repeat: no-repeat;
+}
+
+/* A quarter note in front of sub-titles */
+body[data-section="music"] .md-typeset h3 {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+body[data-section="music"] .md-typeset h3::before {
+  content: "♩ ";
+  color: var(--music-accent);
+}
+
+body[data-section="music"] .md-typeset h4 {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.05rem;
+}
+
+/* List items as notes */
+body[data-section="music"] .md-typeset ul > li::marker {
+  content: "♪  ";
+  color: var(--music-accent);
+}
+
+/* Pictures as album covers */
+body[data-section="music"] .md-typeset img:not(table img) {
+  border-radius: 2px;
+  box-shadow: 0 0.4rem 1rem rgba(61, 36, 89, 0.3);
+  margin: 0 0.6rem 0.8rem 0;
+}
+
+body[data-section="music"] .md-typeset table:not([class]) th {
+  font-family: var(--music-font);
+  font-weight: 700;
+  color: var(--music-ink);
+  border-bottom: 3px double var(--music-staff);
+}
