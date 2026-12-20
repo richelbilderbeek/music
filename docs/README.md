@@ -6,7 +6,8 @@
 > for making parodies.
 > Copyright remains at the author(s) of the songs.
 
-Richel Bilderbeek enjoys making music with fun lyrics
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)
+enjoys making music with fun lyrics
 and a bad joke in the end. That he considers himself
 a bad singer and mediocre piano player does not hold him back
 in giving [performances](https://github.com/richelbilderbeek/performances)
